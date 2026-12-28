@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap');
+
+
+.header{
+    font-family: "Karla", sans-serif;
+    font-size: 48px;
+    text-align: center;
+}
+
+img {
+    border-radius: 50%;
+    width: 200px;
+    height: auto;
+    display: block; 
+    margin: 0 auto;
+}
+
+p {
+    font-family: "Karla", sans-serif;
+    font-size: 24px;
+}
+
+.smallText {
+    font-family: "Karla", sans-serif;
+    font-size: 16px;
+    text-align: center;
+}
+
+.TextContainer {
+    margin: 0 auto;
+    width: 80%;
+    text-align: center;
+}
+
+.TextContainer2 {
+    margin: 0 auto;
+    width: 60%;
+    text-align: left;
+}
+
+.buttonContainer {
+    margin: 0 auto;
+    width: 30%;
+    text-align: center;
+}
+
+.buttonStyle {
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    font-family: "Karla", sans-serif;
+    font-size: 16px;
+    margin: 5px;
+    transition-duration: 0.5s;
+    cursor: pointer;
+    height: 60px;
+    width: 150px;
+}
+
+.button1 {
+    background-color: white; 
+    color: black; 
+    border: 2px solid #50ADCE;
+}
+
+.button1:hover {
+    background-color: #50ADCE;
+    color: white;
+}
+
+.button2 {
+    background-color: white; 
+    color: black; 
+    border: 2px solid #9EC6BD;
+}
+
+.button2:hover {
+    background-color: #9EC6BD;
+    color: white;
+}
+
+.button3 {
+    background-color: white; 
+    color: black; 
+    border: 2px solid #FFD5D7;
+}
+
+.button3:hover {
+    background-color: #FFD5D7;
+    color: white;
+}
+
+.button4 {
+    background-color: white; 
+    color: black; 
+    border: 2px solid #FAD55A;
+}
+
+.button4:hover {
+    background-color: #FAD55A;
+    color: white;
+}
